@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "lvbwmgto",
+  "version": "${version}",
+  "name": "LVBWMGTO",
+  "description": "Let villagers breed with mobGriefing turned off",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/lvbwmgto/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.kuylar.lvbwmgto.Lvbwmgto"
+    ]
+  },
+  "mixins": [
+    "lvbwmgto.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
